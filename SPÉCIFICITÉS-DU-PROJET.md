@@ -1,4 +1,4 @@
-## **Cahier des charges : **
+## Cahier des charges : 
 
 _Polices :_
 
@@ -34,20 +34,20 @@ balise HTML.
 ● Tout le code doit être versionné sur GitHub et le site devra être 
 accessible sur Github Pages une fois terminé.
 
-La cible étant les personnes connectées et pressées, le site sera développé 
+> La cible étant les personnes connectées et pressées, le site sera développé 
 en utilisant l’approche mobile-first. Pour cette raison, seules des 
 maquettes mobiles seront réalisées.
 
-Sur tablette et desktop, le site devra s’adapter, mais ces supports n’étant 
+> Sur tablette et desktop, le site devra s’adapter, mais ces supports n’étant 
 pas prioritaires, leur mise en page est libre.
 
-🟣 Effets graphiques et animations
+## 🟣 Effets graphiques et animations
 
 Les effets accessibles au clic ou au survol sont visibles sur la maquette. 
 Ils devront utiliser les animations ou transitions CSS, pas de JavaScript 
 ni de librairie.
 
-Boutons :
+### Boutons :
 
 ● Au survol, la couleur de fond des boutons principaux devra légèrement 
 s’éclaircir. L’ombre portée devra également être plus visible.
@@ -57,7 +57,7 @@ un bouton "J’aime" en forme de cœur est présent sur la maquette. Au clic, il
 devra se remplir progressivement. Pour cette première version, l’effet peut 
 être apparaître au survol sur desktop au lieu du clic.
 
-Page d’accueil :
+### Page d’accueil :
 
 ● Quand l’application aura plus de menus, un “loading spinner” sera 
 nécessaire. Sur cette maquette, nous souhaitons en avoir un aperçu. Il 
@@ -67,7 +67,7 @@ d'accueil, couvrir l'intégralité de l'écran, et utiliser les animations CSS
 proposition est donc la bienvenue tant qu’elle est cohérente avec la charte
 graphique du site.
 
-Pages de menu :
+### Pages de menu :
 
 ● À l’arrivée sur la page, les plats devront apparaître progressivement avec 
 un léger décalage dans le temps. Ils pourront soit apparaître un par un, 
