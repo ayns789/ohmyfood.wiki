@@ -8,7 +8,7 @@ Le "mobile first" est donc à l'honneur, mais l'application doit pouvoir se lire
 
 Les compétences concernées :
 
-HTML, CSS, SASS ( avec également les méthodologies BEM pour les conventions de nommage, Nesting pour les imbrications de classes, les fonctionnalités propres au préprocesseur SASS ), responsive, animations avancées.
+HTML, CSS, SASS ( avec également les méthodologies BEM pour les conventions de nommage, Nesting pour les imbrications de classes, les fonctionnalités propres au préprocesseur SASS, le pattern 7.1 pour l'architecture des fichiers du projet ), responsive, animations avancées.
 
 Dans les pages annotées sur la droite de cet écran, vous pourrez retrouver les directives principales du projet, les vidéos des animations attendues ainsi que les maquettes des écrans à développer.
 
