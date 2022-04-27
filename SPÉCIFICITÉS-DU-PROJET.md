@@ -12,6 +12,8 @@ _Couleurs :_
 
 > vert : #99E2D0;
 
+***
+
 ## Brief 
 > ● Phase 1 : Développer un site proposant le menu de 4 grands restaurants 
 parisiens.
