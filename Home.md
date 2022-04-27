@@ -11,3 +11,5 @@ Les compétences concernées :
 HTML, CSS, SASS ( avec également les méthodologies BEM pour les conventions de nommage, Nesting pour les imbrications de classes, les fonctionnalités propres au préprocesseur SASS ), responsive, animations avancées.
 
 Dans les pages annotées sur la droite de cet écran, vous pourrez retrouver les directives principales du projet, les vidéos des animations attendues ainsi que les maquettes des écrans à développer.
+
+Pour consulter le visuel du livrable que j'ai développé, 
