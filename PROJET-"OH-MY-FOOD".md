@@ -3,12 +3,15 @@
 Polices :
 
 Logo et titres : Shrikhand;
+
 Texte : Roboto;
 
 Couleurs :
 
 violet : #9356DC;
+
 rose : #FF79DA;
+
 vert : #99E2D0;
 
 ● Phase 1 : Développer un site proposant le menu de 4 grands restaurants 
