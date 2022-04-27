@@ -12,24 +12,25 @@ _Couleurs :_
 
 > vert : #99E2D0;
 
-● Phase 1 : Développer un site proposant le menu de 4 grands restaurants 
+_Brief :_
+> ● Phase 1 : Développer un site proposant le menu de 4 grands restaurants 
 parisiens.
 
-● Phase 2 : Permettre la réservation en ligne et la composition de menus.
+> ● Phase 2 : Permettre la réservation en ligne et la composition de menus.
 
-● Date de livraison de la première version du site : sous 1 mois.
+> ● Date de livraison de la première version du site : sous 1 mois.
 
-● Date de livraison de la deuxième version du site : sous 6 mois.
+> ● Date de livraison de la deuxième version du site : sous 6 mois.
 
-● Le développement devra se faire en CSS, sans JavaScript.
+> ● Le développement devra se faire en CSS, sans JavaScript.
 
-● Aucun framework ne devra être utilisé, en revanche l’utilisation de SASS 
+> ● Aucun framework ne devra être utilisé, en revanche l’utilisation de SASS 
 serait un plus.
 
-● Aucun code CSS ne devra être appliqué via un attribut style dans une 
+> ● Aucun code CSS ne devra être appliqué via un attribut style dans une 
 balise HTML.
 
-● Tout le code doit être versionné sur GitHub et le site devra être 
+> ● Tout le code doit être versionné sur GitHub et le site devra être 
 accessible sur Github Pages une fois terminé.
 
 > La cible étant les personnes connectées et pressées, le site sera développé 
