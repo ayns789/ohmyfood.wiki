@@ -1,0 +1,5 @@
+![Accueil](https://user-images.githubusercontent.com/39958082/165553631-ed2762b3-6984-46c2-9cff-28d5e57f6095.png)
+![Menu - A╠Ç la franc╠ºaise](https://user-images.githubusercontent.com/39958082/165553635-df103029-e91b-4058-b812-d181b8281e9d.png)
+![Menu - La note enchante╠üe](https://user-images.githubusercontent.com/39958082/165553639-7039411b-c135-4a59-a37b-411d5b050aca.png)
+![Menu - La palette du gou╠ét](https://user-images.githubusercontent.com/39958082/165553641-83fbcb85-861c-4e1d-8f09-5ef23046e1e9.png)
+![Menu - Le de╠ülice des sens](https://user-images.githubusercontent.com/39958082/165553644-97b97000-8446-4667-8568-c13f3c7ae47c.png)
