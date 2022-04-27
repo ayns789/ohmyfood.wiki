@@ -1,4 +1,3 @@
-*** Spécificités du projet ***
 
 Polices :
 
