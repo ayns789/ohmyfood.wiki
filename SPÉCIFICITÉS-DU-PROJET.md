@@ -1,18 +1,13 @@
 ## Cahier des charges : 
 
 _Polices :_
-
-_Logo et titres : Shrikhand;_
-
-_Texte : Roboto;_
+> Logo et titres : Shrikhand;
+> Texte : Roboto;
 
 _Couleurs :_
-
-_violet : #9356DC;_
-
-_rose : #FF79DA;_
-
-_vert : #99E2D0;_
+> violet : #9356DC;
+> rose : #FF79DA;
+> vert : #99E2D0;
 
 ● Phase 1 : Développer un site proposant le menu de 4 grands restaurants 
 parisiens.
