@@ -1,4 +1,4 @@
-## Cahier des charges : 
+# Cahier des charges  
 
 _Polices :_
 > Logo et titres : Shrikhand;
@@ -12,7 +12,7 @@ _Couleurs :_
 
 > vert : #99E2D0;
 
-_Brief :_
+## Brief 
 > ● Phase 1 : Développer un site proposant le menu de 4 grands restaurants 
 parisiens.
 
