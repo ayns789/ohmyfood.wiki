@@ -12,4 +12,4 @@ HTML, CSS, SASS ( avec également les méthodologies BEM pour les conventions de
 
 Dans les pages annotées sur la droite de cet écran, vous pourrez retrouver les directives principales du projet, les vidéos des animations attendues ainsi que les maquettes des écrans à développer.
 
-Pour consulter le visuel du livrable que j'ai développé, 
+Pour consulter le visuel du livrable que j'ai développé, [cliquez ici](https://ayns789.github.io/ohmyfood/)
