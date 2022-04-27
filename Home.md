@@ -1,4 +1,4 @@
-# **Bienvenue sur le wiki du projet _Oh My Food_ !** 
+# **Bienvenue sur le wiki du projet _"Oh My Food"_ !** 
 <p align="center">
    <img width="460" height="300" src="https://i.ibb.co/my9WF8s/img-Gugus-Prez.jpg" alt="img-Gugus-Prez">
 </p>
