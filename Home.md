@@ -21,4 +21,6 @@ Le "mobile first" est donc à l'honneur, mais l'application doit pouvoir se lire
 d'affichage en gardant une cohérence visuelle, concernant les affichages sur tablettes et ordinateurs.
 
 ## 3. Les compétences concernées
-> HTML, CSS, SASS ( avec également les méthodologies BEM pour les conventions de nommage, Nesting pour les imbrications de classes, les fonctionnalités propres au préprocesseur SASS, le pattern 7.1 pour l'architecture des fichiers du projet ), responsive, animations avancées.
+> HTML / CSS
+> Responsive / animations avancées
+> SASS ( avec également les méthodologies BEM pour les conventions de nommage, Nesting pour les imbrications de classes, les fonctionnalités propres au préprocesseur SASS, le pattern 7.1 pour l'architecture des fichiers du projet )
