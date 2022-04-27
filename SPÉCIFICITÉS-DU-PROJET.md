@@ -2,7 +2,6 @@
 
 <p align="center">
 Polices :
-
 Logo et titres : Shrikhand;
 
 Texte : Roboto;
