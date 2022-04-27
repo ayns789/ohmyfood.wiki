@@ -22,5 +22,7 @@ d'affichage en gardant une cohérence visuelle, concernant les affichages sur ta
 
 ## 3. Les compétences concernées
 > HTML / CSS
+
 > Responsive / animations avancées
+
 > SASS ( avec également les méthodologies BEM pour les conventions de nommage, Nesting pour les imbrications de classes, les fonctionnalités propres au préprocesseur SASS, le pattern 7.1 pour l'architecture des fichiers du projet )
