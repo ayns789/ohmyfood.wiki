@@ -18,7 +18,7 @@
 > Il s'agit d'un site destiné à être consulté sur mobile, pouvant sélectionner des menus dans un restaurant, pour un client fictif.
 
 Le "mobile first" est donc à l'honneur, mais l'application doit pouvoir se lire sur tout format d'appareil, avec un choix libre 
-d'affichage en gardant une cohérence visuelle, concernant les affichages sur tablettes et ordinateurs.
+d'affichage en conservant une cohérence visuelle, concernant les affichages sur tablettes et ordinateurs.
 
 ## 3. Les compétences concernées
 > HTML / CSS
