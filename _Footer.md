@@ -1,1 +1,1 @@
-# Pour visualiser le livrable que j'ai développé, [veuillez cliquer ici](https://ayns789.github.io/ohmyfood/)
+# Pour visualiser le rendu du livrable que j'ai développé, [veuillez cliquer ici](https://ayns789.github.io/ohmyfood/)
